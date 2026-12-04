@@ -7,6 +7,7 @@ Applied AI engineer. I build LLM agents that work with real systems, and I measu
 | Project | What it shows |
 | --- | --- |
 | [agent-ops-kit](https://github.com/dsnovaesgh/agent-ops-kit) | Multi-agent on the Claude Agent SDK. With a deliberately misconfigured prompt, code blocked 18 of 18 unapproved sends |
+| [voice-sdr-agent](https://github.com/dsnovaesgh/voice-sdr-agent) | Outbound voice agent on a real phone line (SIP over WebSocket, WebRTC, ElevenLabs); qualification and booking decided in code |
 | [chatwoot-agent-bot](https://github.com/dsnovaesgh/chatwoot-agent-bot) | AI agent tested end to end against a real Chatwoot in CI |
 | [lead-qualifier-agent](https://github.com/dsnovaesgh/lead-qualifier-agent) | LangGraph + rules: 100% vs 67% for rules alone on 30 synthetic conversations |
 | [meeting-brief-rag](https://github.com/dsnovaesgh/meeting-brief-rag) | Hybrid RAG with a source for every claim: 100% vs 38% recall for recent-only |
